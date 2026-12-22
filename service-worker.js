@@ -1,6 +1,6 @@
 /* Web staging only. Never share cache lookups or deletion with the production worker. */
 'use strict';
-const REVISION="b54dadbc6df4b430", PREFIX="melesat-web-c13-staging-staff-", CACHE=PREFIX+REVISION, SCOPE="/staging/", FILES=["/staging/","/staging/index.html","/staging/manifest.webmanifest","/staging/boot-825c40f45039bea3.js","/staging/assets/icon-192.png","/staging/assets/icon-512.png","/staging/assets/index-C9oURgpY.css","/staging/assets/index-CzrLpuyR.js","/staging/assets/logo-rsud-ntb.webp","/staging/assets/maskot-melesat.png","/staging/vendor/qrcode.min.js"];
+const REVISION="030752e45261df74", PREFIX="melesat-web-c13-staging-staff-", CACHE=PREFIX+REVISION, SCOPE="/staging/", FILES=["/staging/","/staging/index.html","/staging/manifest.webmanifest","/staging/boot-3bc232ae7d1edde3.js","/staging/assets/icon-192.png","/staging/assets/icon-512.png","/staging/assets/index-BLhUiFVQ.css","/staging/assets/index-CgMfYX46.js","/staging/assets/logo-rsud-ntb.webp","/staging/assets/maskot-melesat.png","/staging/vendor/qrcode.min.js"];
 const allowed=new Set(FILES.map(p=>new URL(p,self.location.origin).href));
 const valid = self.registration.scope===self.location.origin+SCOPE;
 self.addEventListener('install',event=>{
